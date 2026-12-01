@@ -1,0 +1,10 @@
+Assignment 1: 2.8/3.5
+
+- Contact depth is not a controllable parameter. Its physics should be simulated in the SDT
+- Battery drain physics should be located in the SDT not warrant gate
+- No answer found for Part 3.
+
+Assignment 2: 2/3
+
+- No kitchen model found!
+- Fixed base cannot support kitchen model!
