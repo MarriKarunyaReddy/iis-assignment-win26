@@ -10,7 +10,7 @@ Assignment 2: 2/3
 - Fixed base cannot support kitchen model!
 
 
-Assignment 3: 2.7/3
+Assignment 3: 2.7/3 (original) ==> 1.35/3 (too late submission)
 
 - E4: HasPart Vs HasComponent. What is the influence of the relation you established wrt to the asked question?
 - E5: Proof is unsatisfactory, not formal enough!
