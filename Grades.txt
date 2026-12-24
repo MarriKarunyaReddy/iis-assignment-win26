@@ -8,3 +8,11 @@ Assignment 2: 2/3
 
 - No kitchen model found!
 - Fixed base cannot support kitchen model!
+
+
+Assignment 3: 2.7/3
+
+- E4: HasPart Vs HasComponent. What is the influence of the relation you established wrt to the asked question?
+- E5: Proof is unsatisfactory, not formal enough!
+- Warnings: SDT Vs Logic is only of practical matter. Logic can support subsymbolic computation.
+
